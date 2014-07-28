@@ -1,1 +1,0 @@
-![](http://tunkdesign.com/work/nema/img/logo.png)
