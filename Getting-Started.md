@@ -1,16 +1,14 @@
-This page will be formatted asap. This is just a place for me to take notes.
+This page will help you get started with using the NeManager Wrapper.
 
-Login to panel
-Go to download page
-Select your OS
-
-Linux
-Either connect to server via ftp or download with wget
-wget https://panel.nemanager.com/download/lin NeMa
-chmod 711
-
-if you get the following error "/lib/ld-linux.so.2: bad ELF interpreter: No such file or directory"
-
-If you get the following error "Error while loading shared libraries: libz.so.1: cannot open shared object file: No such file or directory" run this command
-Centos | yum install zlib.i686
-zlip is usually pre-installed, but is skipped if you've installed the minimum installation of the OS you're running.
+## CentOS
+_Keep in mind that the guide below was made on a clean minumal installation of CentOS 6.5 x86_64_
+### Run the wrapper
+1. Make sure everything is up to date with **`yum update -y`**
+2. Install missing libraries if you haven't already with **`yum install gtk2.i686 -y`**
+3. To download the wrapper archive, you will need to install **`wget`** if you haven't already with **`yum install wget -y`**
+4. If not already install, install **`unzip`** with **`yum install unzip -y`**
+5. Java is required to start a server, you can usually install it with **`yum install java7 -y`**
+6. Download the archive with **`wget https://panel.nemanager.com/download/lin/archive`**
+7. Unzip the archive with **`unzip archive`**
+8. If needed run **`chmod 711 run.sh`** and **`chmod 711 bin/*`** to give everything the correct permissions to run.
+9. Start the wrapper with **`./run.sh`**
