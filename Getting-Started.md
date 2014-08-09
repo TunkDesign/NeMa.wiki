@@ -1,8 +1,15 @@
 This page will help you get started with using the NeManager Wrapper.
 
+### Creating a server inside the Panel
+1. Login to the panel at https://panel.nemanager.com/
+2. Click on **Settings** and then on **Servers**
+3. Click on **Add Server** under the actions to the left.
+4. Enter the correct information in the correct places.
+5. Click **Add**, and you're done!
+
 ## CentOS
 _Keep in mind that the guide below was made on a clean minumal installation of CentOS 6.5 x86_64_
-### Run the wrapper
+### Running the wrapper
 1. Make sure everything is up to date with **`yum update -y`**
 2. Install missing libraries if you haven't already with **`yum install gtk2.i686 -y`**
 3. To download the wrapper archive, you will need to install **`wget`** if you haven't already with **`yum install wget -y`**
@@ -12,3 +19,30 @@ _Keep in mind that the guide below was made on a clean minumal installation of C
 7. Unzip the archive with **`unzip archive`**
 8. If needed run **`chmod 711 run.sh`** and **`chmod 711 bin/*`** to give everything the correct permissions to run.
 9. Start the wrapper with **`./run.sh`**
+
+### Connecting the wrapper to the panel
+1. Login to the panel at https://panel.nemanager.com/
+2. Click on **Settings** in the top right corner, then click on **Servers**
+3. Select a server and click the button called **Show Secret Key**
+4. Copy that key with `CTRL+C`
+5. Edit the file called `NeManager.ini` in the folder you extracted the archive earlier, by using **`vi NeManager.ini`**, or an editor to your liking.
+6. Paste the key you copied after **`SecretKey=`**. So it looks something like this `SecretKey=d41d8cd98f00b204e9800998ecf8427e`
+7. Save the file. If you're using the `vi` editor, press escape and type `:wq`, then press enter. 
+8. Start or restart the wrapper and you're ready to go! You should be able to access your server via the panel now.
+
+## Windows
+### Running the wrapper
+1. Login to the panel at https://panel.nemanager.com/
+2. Click on **Download** in the navigation bar.
+3. Click on the **Windows Flag**.
+4. Save to desired folder.
+5. Doubleclick **`NeMa.exe`** and you're done!
+
+### Connecting the wrapper to the panel
+1. Login to the panel at https://panel.nemanager.com/
+2. Click on **Settings** in the top right corner, then click on **Servers**
+3. Select a server and click the button called **Show Secret Key**
+4. Copy that key with `CTRL+C`
+5. Open the file named `NeManager.ini` with a text editor of your choice. _Anything but regular notepad is recommended_
+6. Paste the key you copied after **`SecretKey=`**, so it looks something like this `SecretKey=d41d8cd98f00b204e9800998ecf8427e`
+7. Press save and either Start or restart the wrapper, and you're done!
