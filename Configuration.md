@@ -33,7 +33,7 @@ This is the maximum amount of RAM your Minecraft server can use in megabytes. Yo
 `MinMemory` | **Default value:** _256_<br>
 This is the minimum amount of RAM your Minecraft server can use in megabytes. You can change this to anything you want.
 
-`Path` | **Default value:** _\minecraft\_<br>
+`Path` | **Default value:** _/minecraft/_<br>
 This is the directory your Minecraft server will be runned from. If you want to rename it, or have multiple server directories just change this to the appropriate folder name and restart the wrapper.
 
 `Args` | **No default value**<br>
