@@ -1,5 +1,10 @@
 This page will help you get started with using the NeManager Wrapper.
 
+### Table of Contents
+* [CentOS](#centos)
+* [Ubuntu](#ubuntu)
+* [Windows](#windows)
+
 ### Creating a server inside the Panel
 1. Login to the panel at https://panel.nemanager.com/
 2. Click on **Settings** and then on **Servers**
