@@ -1,11 +1,6 @@
 This page will help you get started with using NeManager.
-
-### Table of Contents
-* [CentOS](#centos)
-* [Ubuntu](#ubuntu)
-* [Windows](#windows)
-
-#### Creating an account
+# Getting started
+### Creating an account
 1. Go to the panel at https://panel.nemanager.com/
 2. Click on **Register**.
 3. Complete the form and click on **Register**.
@@ -14,7 +9,14 @@ This page will help you get started with using NeManager.
 6. Complete the form and click on **Activate**.
 7. Login and you're done!
 
-# Getting started
+
+# Wrapper Setup
+### Table of Contents
+* [CentOS](#centos)
+* [Ubuntu](#ubuntu)
+* [Windows](#windows)
+
+
 ## CentOS
 _Keep in mind that the guide below was made on a clean minimal installation of CentOS 6.5 x86_64_
 ### Running the wrapper
@@ -26,7 +28,7 @@ _Keep in mind that the guide below was made on a clean minimal installation of C
 6. If needed run **`chmod 711 ./NeMa`** to give the wrapper the correct permissions to run.
 7. Start the wrapper with **`./NeMa`**
 8. **IMPORTANT**: Keep note of the key that is generated upon starting the wrapper for the first time. _(To generate a new key remove `data/nema.key` and restart the wrapper.)_
-9. Continue to the [Setup](#setup).
+9. Continue to the [Setup](#panel-setup).
 
 ## Ubuntu
 _Keep in mind that the guide below was made on a clean minimal installation of Ubuntu 14.04.1 Server x86_64_<br>
@@ -40,7 +42,7 @@ Credits to [Peter K](https://twitter.com/PeterKr46).
 6. Change the owner with **`sudo chown USER * -R`**. _Replace USER with your username_
 7. Start the wrapper with **`./NeMa`**
 8. **IMPORTANT**: Keep note of the key that is generated upon starting the wrapper for the first time. _(To generate a new key remove `data/nema.key` and restart the wrapper.)_
-9. Continue to the [Setup](#setup).
+9. Continue to the [Setup](#panel-setup).
 
 ## Windows
 ### Running the wrapper
@@ -50,9 +52,9 @@ Credits to [Peter K](https://twitter.com/PeterKr46).
 4. Save to desired folder.
 5. Doubleclick **`NeMa.exe`** and you're done!
 6. **IMPORTANT**: Keep note of the key that is generated upon starting the wrapper for the first time. _(To generate a new key remove `data/nema.key` and restart the wrapper.)_
-9. Continue to the [Setup](#setup).
+9. Continue to the [Setup](#panel-setup).
 
-# Setup
+# Panel Setup
 ### Linking the wrapper to the panel
 1. Login to the panel at https://panel.nemanager.com/
 2. Click on **Settings** in the top right corner, then click on **Servers**.
