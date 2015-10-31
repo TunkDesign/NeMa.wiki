@@ -5,7 +5,7 @@ The configuration file is formatted as `key = value`, and comments are prefixed 
 ## [Security]
 
 `hosts` | **Default value:** _['http://panel.nemanager.com', 'https://panel.nemanager.com']_<br>
-This is a list of hosts that will be allowed to connect to the panel. Editing this is not recommended unless you know what you are doing.
+This is a list of hosts that will be allowed to connect to the wrapper. Editing this is not recommended unless you know what you are doing.
 
 `encoding` | **Default value:** _ISO-8859-1_<br>
 This is the encoding that will be used when processing data.
