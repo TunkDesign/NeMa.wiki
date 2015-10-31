@@ -23,6 +23,12 @@ This is the type of Virtual Machine that java should start. Changing this to `se
 `port` | **Default value:** _20000_<br>
 This is the port the wrapper should run on. If you want more than one wrapper running on the same machine, you will need to change this. You can also change this number if you don't want the wrapper to listen on the default port.
 
+`ip` | **Default value:** _0.0.0.0_<br>
+This is the ip the wrapper should listen on. 0.0.0.0 being all interfaces/available ips.
+
+`ftp` | **Default value:** _20021_<br>
+This is the port the wrapper file manager should run on.
+
 `backups` | **Default value:** _/backups_<br>
 This is where the wrapper should save the backup it generates.
 
