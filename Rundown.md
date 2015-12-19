@@ -1,0 +1,80 @@
+On this page, we will be going through the different pages of NeManager and what they do. Every page will be explained in detail to give you a better understanding on how everything works.
+
+#Login
+This is the first page everyone will ever see when accessing NeManager. Think of this page like the gate to a castle, it is keeping the bad guys out and the good guys in. To access the rest of NeManager, you must first go through this gate. From this page you can go to either the [Register](#register) page or the [Forgot password](#forgot-password) page. 
+When you have successfully logged in, you will be taken to the NeManager [Dashboard](#dashboard) where you will get an overview of your servers.
+
+_Here's a preview of the login page:_
+
+![Login form](http://i.imgur.com/LE4AXiF.png)
+
+#Register
+This is the page almost everyone needs to go through first to get access to what NeManager has to offer. _(We explain why not everyone needs to use this page on the [Add Account](#add-account) page.)_
+
+When accessing this page, you will notice that there's no way to enter your name or the password you want. On top of needing to enter a Captcha, it is to prevent spam accounts from bogging up our systems. Although not being able to enter them here doesn't mean there's no need for a password. As you may have seen on the login page, there's a requirement for a password along with an email address. You will be able to give us your name and set a password on the [Activation](#activation) page.
+
+_Here's a preview of the register page:_
+
+![Register form](http://i.imgur.com/sZkjy5a.png)
+
+After completing the form on this page, you will recieve an email that includes a welcome message and a link to activate your account!
+
+_Here's a preview of the welcome email:_
+
+![Welcome email](http://i.imgur.com/o8tvLhM.png)
+
+#Activation
+This is where you enter your name and set a password to protect your account. After you have filled out this form and clicked on Activate you will be taken back to the login page and a message will appear confirming that you have activated your account. It is now safe to login.
+
+_Here's a preview of the activation page:_
+
+![Activation page](http://i.imgur.com/VECTgkB.png)
+
+#Dashboard
+The dashboard will give you an overview of your servers. Here you can see if a server is online or offline, the ping, how many players each server it has and what version/server software it is running. Clicking on a server either in the quick list or in the default view will take you to that [Server](#server)'s control panel.
+
+_If a server wrapper/daemon is offline, it will be replaced by a box that looks like this:_
+![Wrapper offline](http://i.imgur.com/Eyub2sN.png)
+
+_Here's a preview of the dashboard:_
+![Dashboard](http://i.imgur.com/qRTjAIl.png)
+
+This is also the first time you'll be seeing the navigation bar. It is very easy to navigate and fairly straight to the point. You have the two main buttons, the Dashboard button and the [Download](#download) button. They're going to be used the most, so they're fully visible all the time.
+
+You also have two buttons to the right with dropdown lists. The first button called "Support" will have support related links for easy access.
+
+_Here's a preview of the Support dropdown:_
+
+![Support dropdown](http://i.imgur.com/0ucsiuh.png)
+
+The first link called "Report Bug" will take you to the [Issues](https://github.com/TunkDesign/NeMa/issues) page of this GitHub repo, which is where you can submit any bug reports and issues you may come across.
+
+The second link, "NeManager Wiki", will take you to the [Wiki](https://github.com/TunkDesign/NeMa/wiki) homepage. At which you can find all kinds of information and help on how to fully use NeManager. (Duh, you're already here and reading this article!)
+
+The third link is something for the programmers out there, the "[NeManager API](https://panel.nemanager.com/docs/api/)"! This allows you to use NeManager from outside of NeManager.(Gasp! Mind blowing!) You can find all the current actions on the [Actions](https://panel.nemanager.com/docs/api/models/) list.
+
+_Here's a preview of the Settings dropdown:_
+
+![Settings dropdown](http://i.imgur.com/cTgu0so.png)
+
+This is where you will find any pages that you can use to modify things within NeManager, such as adding new servers or changing your name.
+
+The first link, "[Servers](#servers)", gives you an editable overview of your current servers and wrappers. 
+
+The second link called "[System](#system)", gives you an overview of the system and allows you to change system related settings. The overview includes things such as license information and API access tokens.
+
+The third link will take you to the "[Account](#account)" page, at which you can change settings related to your account and even enable Two-Factor Authentication!
+
+The fourth link should be self explanatory. Clicking "Logout" will log you out of NeManager, kill your session if you wish, and send you back to the login page with no trace of you ever being logged in.
+
+#Download
+Here you can download the wrapper/daemon that will power your servers. You can choose between the two operating systems, Linux and Windows. The wrapper is very light weight for what it does and barely use any resources on your system of choice.
+
+The requirements for running it on Windows are that you must be running it on Windows Vista and above. It can not be run on Windows XP. (As Microsoft stopped supporting it, we did as well.)
+
+To run it on Linux/Unix you just need anything like CentOS 5 or above. Doesn't have to be CentOS, but it is recommended.
+
+If you need help installing/setting up NeManager, check out the [Wrapper Setup](https://github.com/TunkDesign/NeMa/wiki/Getting-Started#wrapper-setup)
+
+_Here's a preview of the download page:_
+![Download page](http://i.imgur.com/N5DtC4G.png)
