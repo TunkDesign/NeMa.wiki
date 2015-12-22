@@ -77,4 +77,26 @@ To run it on Linux/Unix you just need anything like CentOS 5 or above. Doesn't h
 If you need help installing/setting up NeManager, check out the [Wrapper Setup](https://github.com/TunkDesign/NeMa/wiki/Getting-Started#wrapper-setup)
 
 _Here's a preview of the download page:_
+
 ![Download page](http://i.imgur.com/N5DtC4G.png)
+
+#Servers
+This is where you will be able to add, edit and remove daemons and or servers you have added. The design of this page should be almost identical to the [Dashboard](#dashboard) to make it easier for you. The sidebar shows the current amount of servers and wrappers you have, and how many you can have. When you reach the maximum in each category, you will notice that the buttons disappear. 
+
+The button functions on the daemon/wrapper boxes are quite easy to understand by just looking at them, but we'll explain them anyway.
+
+![Wrapper Layout](http://i.imgur.com/szxah30.png)
+
+##### Wrapper Title
+There are three buttons next to the daemon title.
+
+The green one with a plus-sign and the text "[Add Server](#add-server)" is pretty self-explanatory. It will take you to the form to add another server to that daemon.
+
+The blue button with a wrench will take you to the daemon [Edit](#edit-wrapper) page, where you will be able to change daemon settings.
+
+The red button to the far right with a trashcan is pretty obvious as well. It will take you to the page where you can [Remove the Wrapper](#remove-wrapper).
+
+##### Wrapper 
+
+_Here's a preview of the servers page:_
+![Servers page](http://i.imgur.com/tbV77DS.png)
