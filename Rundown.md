@@ -81,7 +81,7 @@ _Here's a preview of the download page:_
 ![Download page](http://i.imgur.com/N5DtC4G.png)
 
 #Servers
-This is where you will be able to add, edit and remove daemons and or servers you have added. The design of this page should be almost identical to the [Dashboard](#dashboard) to make it easier for you. The sidebar shows the current amount of servers and wrappers you have, and how many you can have. When you reach the maximum in each category, you will notice that the buttons disappear. 
+This is where you will be able to add, edit and remove daemons and or servers you have added. The design of this page should be almost identical to the [Dashboard](#dashboard) to make it easier for you. The sidebar shows the current amount of servers and wrappers you have, and how many you can have. When you reach the maximum in each category, you will notice that the "[Add Wrapper](#add-wrapper)" and "[Add Server](#add-server)" buttons disappear. 
 
 The button functions on the daemon/wrapper boxes are quite easy to understand by just looking at them, but we'll explain them anyway.
 
@@ -96,7 +96,52 @@ The blue button with a wrench will take you to the daemon [Edit](#edit-wrapper) 
 
 The red button to the far right with a trashcan is pretty obvious as well. It will take you to the page where you can [Remove the Wrapper](#remove-wrapper).
 
-##### Wrapper 
+##### Wrapper Servers
+The servers that are added to a wrapper only have 2 buttons. They a also very self-explanitory and does the same as above but with the selected server instead.
+
+The blue button with a wrench will take you to the [Edit Server](#edit-server) page, allowing you to change server related settings.
+
+The red trashcan will go to the [Remove Server](#remove-server) page, giving you the option to remove the selected server and generating a backup.
 
 _Here's a preview of the servers page:_
 ![Servers page](http://i.imgur.com/tbV77DS.png)
+
+#Add Wrapper
+This is the page you will first see when adding a new wrapper/daemon to NeManager. Filling out this form will add a wrapper/daemon to your panel.
+
+I will go through the inputs you will find on this page, because they can seem confusing at first, but I assure you, they're not.
+
+#####Name
+As the name suggest (see what I did there?), it is the display name. This is the piece of text that will help you identify your wrapper/daemon within NeManager.
+
+_Here's a preview of what it looks like:_
+
+![Wrapper name preview](http://i.imgur.com/tnBgWqe.png)
+
+#####Host
+This is where you enter the IP/URL of where your wrapper/daemon is located. To easily find out on any computer go to [Google](https://google.com), search "ip" and Google will tell you what your IP is.
+
+_Here's a preview of what that could look like:_
+
+![Google IP search](http://i.imgur.com/P7t9287.png)
+
+#####Wrapper port
+Unless you haven't changed any [Configuration](https://github.com/TunkDesign/NeMa/wiki/Configuration) settings, this should be 20000. Don't change this unless you know what you're doing. 
+
+#####Wrapper key
+This is the part that can be confusing to most. "Wrapper key? I need a key?". Yes, this is the identification key that only shows up once when starting the wrapper/daemon. It is a private key and should **never** is a million years, be shown to anyone, or posted publically. This allows NeManager and only your panel to securely talk to the wrapper/daemon. 
+
+_Here's the key that shows up the first time you're starting your wrapper:_
+
+![Wrapper secret key](http://i.imgur.com/n2o2IjQ.png)
+
+Don't worry, I am not showing everyone your key by displaying this image. The key is a randomly generated **unique** key. It will never be the same as anyone.
+
+#####IPs and Ports
+This one is completely optional and is there to give more flexibility to sysadmins. Here you can assign more for servers to use.
+
+_Here's a preview of what it looks like with more ips added:_
+![Wrapper ips and ports](http://i.imgur.com/GiZHPub.png)
+
+_Here's a preview of the wrapper adding page:_
+![Add a wrapper](http://i.imgur.com/6Go76Yi.png)
