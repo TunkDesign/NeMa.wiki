@@ -138,10 +138,65 @@ _Here's the key that shows up the first time you're starting your wrapper:_
 Don't worry, I am not showing everyone your key by displaying this image. The key is a randomly generated **unique** key. It will never be the same as anyone.
 
 #####IPs and Ports
-This one is completely optional and is there to give more flexibility to sysadmins. Here you can assign more for servers to use.
+This one is completely optional and is there to give more flexibility to sysadmins. Here you can assign more IP's for servers to use.
 
 _Here's a preview of what it looks like with more ips added:_
 ![Wrapper ips and ports](http://i.imgur.com/GiZHPub.png)
 
 _Here's a preview of the wrapper adding page:_
 ![Add a wrapper](http://i.imgur.com/6Go76Yi.png)
+
+#Add Server
+This is where you will be able to add servers to a wrapper/daemon. I will also go through the input boxes of this form to give you a better understanding on how it works. 
+
+#####Name
+As the wrapper adding page, this is the display name. This will help you identify your server after adding it.
+
+#####Available IPs
+Remember the optional [IP's and Ports](#ips-and-ports) setting when you added a wrapper? If you didn't specify anything in those boxes, we will have done that automatically for you. Select the IP you want to assign the server to.
+
+#####Available Ports
+After selecting an IP, you will be able to set a port for your server. The default range should be 25565 (Default) to 25575, allowing you to select what port you want your server to run on.
+
+#####Minimum RAM
+This is what the absolute minimum of ram, in megabytes, the server should use.
+
+#####Maximum RAM
+This is the absolute maximum amount of ram, also in megabytes, that the server should use.
+
+#####Server Type
+There are quite a few types of Minecraft servers out there. This list will tell you what NeManager can run, so just select what you plan on using.
+
+#####Server Jar
+No server jars will be provided with NeManager, this is because the laws prevent us from doing so. So instead you will need to add your own to the wrapper/daemon folder called "jars", before you can use NeManager.
+
+#####Startup Arguments
+This is optional, and pretty self explanitory for sysadmins that need it. So I won't go into detail to what it does.
+
+#####Public
+This is whether or not you want your server to be shown in the public server list at the main website, [nemanager.com](http://nemanager.com). Only set this to true if you want your server to be shown as public. This doesn't affect any server settings at all, and is just for us to see if you want to show it on the website or not.
+
+_Here's a preview of the server adding page:_
+![Add a server](http://i.imgur.com/YBnoeMv.png)
+
+#Edit Wrapper
+This page is used if you need to update your secret key, or need to change something.
+
+_See [Add Wrapper](#add-wrapper) for more information._
+
+#Remove Wrapper
+This is the page you will see when you want to remove a wrapper. You will know what to do when going to this page.
+All you need to do is type "DELETE" in the only input box, and set "Backup" to _YES_ if you want a backup sent to you (For users on the premium plan only!).
+
+Something to note is that this will not actually delete the actual wrapper files from the computer/server it is running on. It will only delete the server files and the data related to the wrapper/servers inside of NeManager.
+
+_Here's a preview of the wrapper removal page:_
+![Remove a wrapper](http://i.imgur.com/xm3fkqR.png)
+
+#Edit Server
+This page is used if you need to change server related settings.
+
+_See [Add Server](#add-server) for more information._
+
+#Remove Server
+This page is identical to the [wrapper removal](#remove-wrapper) page in terms of function and design, so _see [Remove Wrapper](#remove-wrapper) for more information._
