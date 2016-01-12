@@ -200,3 +200,73 @@ _See [Add Server](#add-server) for more information._
 
 #Remove Server
 This page is identical to the [wrapper removal](#remove-wrapper) page in terms of function and design, so _see [Remove Wrapper](#remove-wrapper) for more information._
+
+#System
+This is the "landing" page of the system pages. This page shows you your current license status, and if no license has been purchased it will show you directions on how to purchase one and a button to the [Purchase](#purchase)page. This "landing" page also gives you the ability to [Generate Token](#generate-token)s for the [NeManager API](https://panel.nemanager.com/docs/api/)
+
+_Here's a preview of the system page:_
+![System page](http://i.imgur.com/zfVSM51.png)
+
+There are 4 other pages you can access from the landing page.
+
+The first one is the [Logs](#logs), which will show you a list of every action that has been made within NeManager from any of the users on your panel.
+
+The second one is a list of the current [Accounts](#accounts) on this panel. Including yourself.
+
+The third one is a list of all permission [Groups](#groups). These are for restricting certain areas within NeManager.
+
+The fourth and last page, is an [About](#about) page, with a list of all the current technologies that NeManager is built upon.
+
+#Generate Token
+There's nothing to really describe about this popup. The only thing to note is that if you want someone to be able to modify something on your NeManager installation, from a distance, you need to check the "write data" checkbox.
+
+_Here's a preview of the token generation popup:_
+
+![Token Generation](http://i.imgur.com/XeYn8v3.png)
+
+#Remove Token
+To remove a token, just click the red trashcan button after generating a token.
+
+Here's a preview of what it will look like:_
+
+![Token removal](http://i.imgur.com/NTquHm5.png)
+
+**Note:** You need to accept the deletion. The process is just like, [Removing a wrapper](#remove-wrapper) and [Removing a server](#remove-server).
+
+#Logs
+NeManager will log any action within NeManager, so you (and us), can see everything that happens and will help us find out who did what if something goes wrong.
+
+_Here's a preview of the logs page:_
+![Logs page](http://i.imgur.com/AcNYMz5.png)
+
+#Accounts
+This is a list of all accounts that has been connected to your NeManager installation. You will usually be at the top, placed in the group "Superuser". This means that you have access to everything and can't be changed, or removed by anyone.
+
+As you may notice about the preview below is that there's a column called "Secured" and everyone but Thomas Palmer has it. NeManager includes [Two Factor Authentication](#two-factor-authentication), which is a very simple way to make your account very secure. Although it is recommended, Thomas don't actually need it because his permission group doesn't give him access to anything of importance. Thomas is not trusted with those things.
+
+_Here's a preview of the account list:_
+![Account list](http://i.imgur.com/WRK3Vy8.png)
+
+From this page you will be able to [Add Account](#add-account)s, [Edit Account](#edit-account)s and [Remove Account](#remove-account)s. You will be able to find those buttons very easily.
+
+#Add Account
+There's not much you need to add a new account to your NeManager installation. All you need is the email of a person you want to invite to help you with your servers. Well, you may want to [Add a Group](#add-group) with special permissions, if you don't want to use the default permissions.
+
+_Here's a preview of the account adding page:_
+![Add account](http://i.imgur.com/qCg8bLX.png)
+
+#Edit Account
+If you ever need to change the permission group of a user, you will need to edit their account. This page is exactly like the [Add Account](#add-account) page, except you can't change their email address.
+
+_See [Add Account](#add-account) for more information._
+
+#Remove Account
+As any previous removal page, this procedure is the same. It is kept the same to make it easier for users.
+
+_See [Remove Wrapper](#remove-wrapper) for more information._
+
+#Groups
+This page will show you a list of the current permission groups, and give you the ability to [Add a Group](#add-group), [Edit a Group](#edit-group) or [Remove a Group](#remove-group). As with any previous list, this functions the same.
+
+_Here's a preview of the permission groups:_
+![Group list](http://i.imgur.com/HI58AfH.png)
