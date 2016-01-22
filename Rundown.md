@@ -270,3 +270,28 @@ This page will show you a list of the current permission groups, and give you th
 
 _Here's a preview of the permission groups:_
 ![Group list](http://i.imgur.com/HI58AfH.png)
+
+#Add Group
+This is one of the most advanced pages you will come across when using NeManager. This page allows you to basically do anything with the permissions system NeManager has. I think it is safe to say that no other panel will allow you to do this much with their permissions.
+
+To change the permissions of a user, all you need to do is to create a group using this page with the permissions you want the user to have and simply change their permission group. _See [Add Account](#add-account) for more information._
+
+_Here's a preview of the group adding page:_
+![Add Group](http://i.imgur.com/garZSEx.png)
+_Due to the size of this page, we are not able to show you the entire page. You will have to see it by yourself to understand._
+
+#Edit Group
+As with any previous edit pages, this is simply a copy of the [Add Group](#add-group) page.
+
+_See [Add Group](#add-group) for more information._
+
+#Remove Group
+To keep the design simple, we keep the same layout throughout the whole software.
+
+_See [Remove Wrapper](#remove-wrapper) for more information._
+
+#About
+Here's all the people and technologies that helped make NeManager a thing. If you get time, make sure to check them out! We couldn't have done it without them!
+
+_Here's a preview of the about page:_
+![About page](http://i.imgur.com/ncG7WNe.png)
