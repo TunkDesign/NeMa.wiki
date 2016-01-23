@@ -67,6 +67,92 @@ The third link will take you to the "[Account](#account)" page, at which you can
 
 The fourth link should be self explanatory. Clicking "Logout" will log you out of NeManager, kill your session if you wish, and send you back to the login page with no trace of you ever being logged in.
 
+#Server
+This is the control board for your servers. 
+
+_Here's a preview of the main controls:_
+![Server Control](http://i.imgur.com/QOTGyVU.png)
+
+##Console
+The console is the first page you will see when accessing this page. This is the page you're going to use the most.
+This is your standard console that you can use to directly interact with your server. Although it is a reworked version of the default console, it is the same in terms of how the default one works.
+
+##Players
+This is a detailed list of connected players. This will also allow you to easily kick and ban someone.
+
+_Here's a preview of the player list:_
+![Player manager](http://i.imgur.com/L2wqdRx.png)
+
+Clicking on either "Kick" or "Ban" will trigger a popup allowing you to enter a reason.
+
+_Here's a preview of the player popup:_
+
+![Player popup](http://i.imgur.com/H6JXtoo.png)
+
+##Worlds
+The worlds tab shows you a list of worlds on this server, and allows you to remove any of them.
+
+_Here's a preview of the world list:_
+![World manager](http://i.imgur.com/KpZb8O9.png)
+
+Clicking "Remove" will show a popup. You will have to agree to removing a world, to prevent accidental removals.
+
+_Here's a preview of the world removal popup:_
+
+![World removal](http://i.imgur.com/sPQqJtd.png)
+
+##Plugins/Mods
+The plugin/mods tab will say different things depending on if you're using a server or a modpack. But the features are the same.
+
+_Here's a preview of the plugin list:_
+
+![Plugin management](http://i.imgur.com/TEHsCA8.png)
+
+##Configuration
+You will not find an easier way to edit your server config file. This and with instant saving? Can't get much better than this!
+
+_Here's a preview of the configuration tab:_
+
+![Configuration tab](http://i.imgur.com/ACOSdpm.png)
+
+##Backups
+Although this tab isn't completely finished as of the writing of this paragraph, it shows what it will include once done. Restore, remove and Save to cloud(!).
+
+_Here's a preview of the backups tab:_
+
+![Backups tab](http://i.imgur.com/Q1qkXMj.png)
+
+##Schedule
+You will never have a scheduling system like this in another panel. Our scheduling takes advantage of the cron syntax, allowing you to do essentially everything.
+
+_Here's a preview of the scheduling tab:_
+![Schedule tab](http://i.imgur.com/Eb94uNY.png)
+
+We offer two ways of adding more tasks to your schedule.
+
+###The Wizard
+The easiest option being the Wizard, which is basically just a point and click type of wizard. It gives you an easy way to schedule tasks.
+
+_Here's a preview of the wizard:_
+
+![Schedule wizard](http://i.imgur.com/aIHtea7.png)
+
+###The Raw Way
+This is the way of the pro's. If you know your way around the cron syntax and use it on a regular basis, this shouldn't be a problem for you!
+
+_Here's a preview of the raw input method:_
+
+![Scheduler raw](http://i.imgur.com/Svq68Vx.png)
+
+##Files
+This is for the built in FTP server ([currently broken](https://github.com/TunkDesign/NeManager-Wrapper/commit/b36bc9e77286440693a99645e4477dfdf6b9b9f1) as the writing of this paragraph). Use this tab to get the ftp account information to access the files on your server.
+
+This will tab later include a built in ftp client.
+
+_Here's a preview of the files tab:_
+
+![Files tab](http://i.imgur.com/koM1XGZ.png)
+
 #Download
 Here you can download the wrapper/daemon that will power your servers. You can choose between the two operating systems, Linux and Windows. The wrapper is very light weight for what it does and barely use any resources on your system of choice.
 
@@ -295,3 +381,21 @@ Here's all the people and technologies that helped make NeManager a thing. If yo
 
 _Here's a preview of the about page:_
 ![About page](http://i.imgur.com/ncG7WNe.png)
+
+#Account
+This is your own account settings. The settings you find on this page correspond to your account, and yours only. This gives you the ability to change the language and styling of NeManager. As time passes, more and more languages and styles will get added.
+
+You can change you name, but not your email (for reasons) and toggle email notifications on an off. Email notifications are default turned on, so if you don't want any email notifications, turn this off.
+
+From here you can even turn on [Two-Factor Authentication](#two-factor-authentication), to make your account even more secure!
+
+_Here's a preview of the account page:_
+![Account settings](http://i.imgur.com/5NB5qU8.png)
+
+#Two-Factor Authentication
+This is one of the more important pages you will find within NeManager. This will allow you to enable that extra protection to your account.
+
+This page is pretty self-explanitory and has most of its information on the page already, so I won't go into detail on what it is here. Just check it out! :)
+
+_Here's a preview of the two-factor authentication page:_
+![TFA](http://i.imgur.com/UN6okX4.png)
