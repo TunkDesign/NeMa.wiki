@@ -145,7 +145,7 @@ _Here's a preview of the raw input method:_
 ![Scheduler raw](http://i.imgur.com/Svq68Vx.png)
 
 ##Files
-This is for the built in FTP server ([currently broken](https://github.com/TunkDesign/NeManager-Wrapper/commit/b36bc9e77286440693a99645e4477dfdf6b9b9f1) as the writing of this paragraph). Use this tab to get the ftp account information to access the files on your server.
+This is for the built in FTP server. Use this tab to get the ftp account information to access the files on your server.
 
 This will tab later include a built in ftp client.
 
