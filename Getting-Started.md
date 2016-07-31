@@ -31,6 +31,15 @@ _Keep in mind that the guide below was made on a clean minimal installation of C
 9. Continue to the [Setup](#panel-setup).
 
 ## Ubuntu
+
+**Note:** You need to install the 32x libraries for Ubuntu if you are running 64x. This can be done by running the following commands:<br>
+**`sudo dpkg --add-architecture i386`<br>
+`sudo apt-get update`<br>
+`sudo apt-get install libc6:i386 libncurses5:i386 libstdc++6:i386 zlib1g:i386`**
+
+_Credits to [LordMantil](https://github.com/LordMantil) | Original solution: [AWS Server - Ubuntu 14 - Issues launching wrapper - command not found](https://github.com/TunkDesign/NeMa/issues/28#issuecomment-235815132)_
+___
+
 _Keep in mind that the guide below was made on a clean minimal installation of Ubuntu 14.04.1 Server x86_64_<br>
 Credits to [Peter K](https://twitter.com/PeterKr46).
 ### Running the wrapper
