@@ -1,4 +1,4 @@
-######_As of NeManager 2.2.0 you have the ability to use zip files when creating a server. This will allow you to create servers that require more than just a single .jar to run._
+###### _As of NeManager 2.2.0 you have the ability to use zip files when creating a server. This will allow you to create servers that require more than just a single .jar to run._
 
 ### Giving the archive a name
 In order for everything to work correctly, you need to give this archive a specific name. You need to give it the name of the main .jar executable in the archive.
