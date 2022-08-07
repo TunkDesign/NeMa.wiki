@@ -10,6 +10,9 @@ This is a list of hosts that will be allowed to connect to the wrapper. Editing 
 `encoding` | **Default value:** _ISO-8859-1_<br>
 This is the encoding that will be used when processing data.
 
+`polling` | **Default value:** _0.1_<br>
+This is the rate of which the wrapper sends and recieves data from the panel.
+
 ## [Java]
 
 `path` | **Default value:** _java_<br>
