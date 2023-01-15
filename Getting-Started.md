@@ -56,7 +56,7 @@ Credits to [Peter K](https://twitter.com/PeterKr46).
 ## Windows
 ### Running the wrapper
 1. Login to the panel at https://panel.nemanager.com/
-2. Click on **Download** in the navigation bar.
+2. Click on **Download** in the sidebar.
 3. Click on the **Windows Flag**.
 4. Save to desired folder.
 5. Doubleclick **`NeMa.exe`** and you're done!
@@ -66,7 +66,7 @@ Credits to [Peter K](https://twitter.com/PeterKr46).
 # Panel Setup
 ### Linking the wrapper to the panel
 1. Login to the panel at https://panel.nemanager.com/
-2. Click on **Settings** in the top right corner, then click on **Servers**.
+2. Click on **Servers** in the sidebar.
 3. Click on **Add Wrapper**.
 4. Use the following template to fill in the form:<br>
 `Name` | The name to be shown on the panel when accessing the wrapper.<br>
@@ -80,15 +80,15 @@ Credits to [Peter K](https://twitter.com/PeterKr46).
 _**Note**: Make sure to add any server .jar files you want to be able to use to the folder `jars` inside the NeManager root folder._
 
 1. Login to the panel at https://panel.nemanager.com/
-2. Click on **Settings** in the top right corner, then click on **Servers**.
+2. Click on **Servers** in the sidebar.
 3. Select the wrapper you want to add a server on and click on **Add Server**.
 4. Use the following template to fill in the form:<br>
 `Name` | The name to be shown on the panel when accessing the server.<br>
-`IP and Port` | The IP and Port you want to use.<br>
 `Minimum RAM` | This is the minimum amount of ram you want the server to use in megabytes.<br>
 `Maximum RAM` | This is the maximum amount of ram you want the server to use in megabytes.<br>
 `Server Type` | This is the type of server you are going to be running.<br>
 `Server Jar` | This is the jar you want the server to use when running. _(Check out the note before the steps in this section)_<br>
 `Startup Arguments` | This is **optional** and should only be used if you know what you're doing. Self explanatory.<br>
+`IP and Port` | The IP and Port you want to use.<br>
 `Public` | Set this to _Yes_ if you want your server to be shown on the main website serverlist.<br>
 5. Click on **Add** to add this server to the selected wrapper.
