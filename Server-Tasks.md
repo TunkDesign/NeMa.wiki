@@ -1,4 +1,4 @@
-Server tasks allows you to automate actions that usually require human interaction. This makes managing a server really easy. You can anything from the most basic thing to very advanced server tasks.
+Server tasks allows you to automate actions that usually require human interaction. This makes managing a server really easy. You can do anything from the most basic thing to very advanced server tasks.
 
 # Scheduler
 
